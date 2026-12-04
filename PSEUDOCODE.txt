@@ -1,0 +1,211 @@
+1. Find a, b, c.
+a=18
+b=7
+c=a+b  25
+a=c-b  18
+b=a*2  36
+c=b%5  
+PRINT a,b,c
+Your answer: 18 ,36,1
+2. Find total.
+price=25
+quantity=6
+discount=20
+total=price*quantity
+total=total-discount
+PRINT total
+Your answer:  130
+3. Find x and y.
+a=29
+b=5
+x=a//b
+y=a%b
+PRINT x,y 
+Your answer: 5,4 
+4. Find result.
+a=4
+b=3
+result=a**b+2
+PRINT result
+Your answer: 66
+5. Find x and y.
+x=15
+y=9
+x=x+y
+y=x-y
+x=x-y
+PRINT x,y
+Your answer: 9,15
+6. Find c and d.
+a=12
+b=4
+c=a/b
+d=a//b
+PRINT c,d
+Your answer:  3.0,3
+7. Find amount.
+wallet=500
+spent=175
+amount=wallet-spent
+amount=amount+50
+PRINT amount
+Your answer: 375
+8. Find m.
+m=10
+m=m+5
+m=m*2
+m=m-8
+PRINT m
+Your answer: 22
+9. What is printed?
+a=17
+b=6
+PRINT a>b
+PRINT a==b
+PRINT a!=b
+Your answer: True,False,True
+10. Find answer.
+x=12
+y=20
+answer=(x<y) AND (y<25)
+PRINT answer
+Your answer: True
+11. Find answer.
+a=8
+b=12
+answer=(a>10) OR (b==12)
+PRINT answer
+Your answer: True
+12. What is printed?
+marks=32
+IF marks>=35: PRINT 'Pass' ELSE: PRINT 'Fail'
+Your answer:Pass
+13. What is printed?
+wallet=220
+price=180
+IF wallet>=price: PRINT 'Biryani' ELSE: PRINT 'Tiffin'
+Your answer: 'Biryani'
+14. What is printed?
+age=16
+IF age>=18: PRINT 'Eligible' ELSE: PRINT 'Not eligible'
+Your answer: 'Not eligible'
+15. What is printed?
+number=24
+IF number%2==0: PRINT 'Even' ELSE: PRINT 'Odd'
+Your answer: 'Even'
+16. Find x.
+x=10
+IF x>5: x=x+4 ELSE: x=x-4
+PRINT x
+Your answer:14
+17. What is printed?
+a=15
+b=15
+IF a>b: PRINT 'A' ELSE IF a==b: PRINT 'Equal' ELSE: PRINT 'B'
+Your answer: 'Equal'
+18. What is printed?
+temperature=38
+IF temperature>=35: PRINT 'Hot' ELSE IF temperature>=25: PRINT 'Warm' ELSE: PRINT 'Cool'
+Your answer:'Hot'
+19. What is printed?
+marks=78
+IF marks>=90: PRINT 'A' ELSE IF marks>=75: PRINT 'B' ELSE IF marks>=50: PRINT 'C' ELSE: PRINT 'Fail'
+Your answer: 'B'
+20. What is printed?
+age=12
+IF age<13: PRINT 'Child' ELSE IF age<=19: PRINT 'Teenager' ELSE: PRINT 'Adult'
+Your answer: 'child'
+21. What is printed?
+units=150
+IF units<=100: PRINT 'Low' ELSE IF units<=200: PRINT 'Medium' ELSE: PRINT 'High'
+Your answer: 'Medium'
+22. What is printed?
+choice=2
+IF choice==1: PRINT 'Withdraw' ELSE IF choice==2: PRINT 'Deposit' ELSE IF choice==3: PRINT 'Balance' ELSE: PRINT 'Invalid'
+Your answer: 'Deposit'
+23. What is printed?
+number=0
+IF number>0: PRINT 'Positive' ELSE IF number<0: PRINT 'Negative' ELSE: PRINT 'Zero'
+Your answer: 'Zero'
+24. What is printed?
+score=49
+IF score>=90: PRINT 'Excellent' ELSE IF score>=60: PRINT 'Good' ELSE IF score>=35: PRINT 'Pass' ELSE: PRINT 'Fail'
+Your answer: 'Pass'
+25. Find x.
+x=10
+IF x>5: x=x+5
+IF x>12: x=x*2 ELSE: x=x-2
+PRINT x
+Your answer: 30
+26. What is printed?
+a=10
+b=20
+c=30
+IF a<b: IF b<c: PRINT 'First' ELSE: PRINT 'Second' ELSE: PRINT 'Third'
+Your answer: 'First'
+27. Find count.
+count=0
+FOR i=1 TO 4: IF i%2==0: count=count+2 ELSE: count=count+1
+PRINT count
+Your answer: 6
+28. What is printed?
+a=[3,6,9,12]
+PRINT a[0],a[2],a[3]
+Your answer: 3,9,12
+29. Find total.
+a=[2,4,6,8]
+total=a[0]+a[1]+a[3]
+PRINT total
+Your answer: 14
+30. What is printed?
+a=[5,10,15,20]
+a[1]=a[0]+a[2]
+PRINT a[1]
+Your answer: 20
+31. Find sum.
+sum=0
+FOR i=1 TO 5: sum=sum+i
+PRINT sum
+Your answer: 15
+32. How many times is Hello printed?
+FOR i=1 TO 4: PRINT 'Hello'
+Your answer: Hello Hello Hello Hello (total=4)
+33. What is printed?
+x=5
+IF x>=5 AND x<=10: PRINT 'In range' ELSE: PRINT 'Out of range'
+Your answer: 'In range'
+34. What is printed?
+password='python123'
+IF password=='python123': PRINT 'Login successful' ELSE: PRINT 'Try again'
+Your answer: 'Login sucessful'
+35. What is printed?
+bill=1250
+IF bill>=2000: PRINT '20% discount' ELSE IF bill>=1000: PRINT '10% discount' ELSE: PRINT 'No discount'
+Your answer: '10% discount'
+36. Find final_amount.
+bill=800
+IF bill>=1000: final_amount=bill-100 ELSE: final_amount=bill-20
+PRINT final_amount
+Your answer: 780
+37. What is printed?
+a=7
+b=3
+IF a%b==1: PRINT 'One' ELSE IF a%b==2: PRINT 'Two' ELSE: PRINT 'Other'
+Your answer: One
+38. What is printed?
+day=6
+IF day==1: PRINT 'Monday' ELSE IF day==2: PRINT 'Tuesday' ELSE IF day==6: PRINT 'Saturday' ELSE: PRINT 'Other day'
+Your answer: 'Saturday'
+39. Find result.
+a=5
+b=8
+c=12
+IF a<b AND b<c: result=a+b+c ELSE: result=a*b
+PRINT result
+Your answer:  25
+40. What is printed?
+marks=85
+attendance=90
+IF marks>=75 AND attendance>=75: PRINT 'Eligible' ELSE: PRINT 'Not eligible'
+Your answer: 'Eligible
+
